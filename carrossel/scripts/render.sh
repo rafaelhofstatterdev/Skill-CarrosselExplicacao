@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Renderiza cada lâmina (#s1..#sN) de um carrossel HTML em PNG 1080x1440.
+# Renderiza cada lâmina (#s1..#sN) de um carrossel HTML em PNG 1080x1350 (4:5).
 # Uso: render.sh <carrossel.html> <pasta-saida> [n_laminas=7]
 set -euo pipefail
 HTML="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")"
@@ -17,7 +17,7 @@ fi
 [ -z "$CH" ] && { echo "Chrome/Chromium não encontrado. Defina CHROME=/caminho/do/chrome" >&2; exit 1; }
 for i in $(seq 1 "$N"); do
   "$CH" --headless=new --disable-gpu --hide-scrollbars --allow-file-access-from-files \
-    --virtual-time-budget=5000 --window-size=1080,1440 \
+    --virtual-time-budget=5000 --window-size=1080,1350 \
     --screenshot="$OUT/$(printf %02d "$i").png" "file://$HTML#s$i" 2>/dev/null
 done
 ls "$OUT"

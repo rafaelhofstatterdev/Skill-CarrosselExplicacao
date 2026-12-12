@@ -2,6 +2,8 @@
 
 Escolha o tipo pelo objetivo. As sequências são ponto de partida: ajuste ao número de batidas da história, em geral de 5 a 9 lâminas. Em todas, a última é o CTA curto.
 
+Em qualquer tipo, a capa pode ser a **capa objeto** ("vaca roxa", `.s.capa-objeto`) em vez da capa com foto ou da capa sem foto. Ela rende mais em denúncia, lista e problema da cidade, onde existe um objeto concreto: a conta, o ônibus, o prato. Esse mesmo objeto volta em toda lâmina (SKILL.md, regra 10), e a citação com foto do Rafael passa a ser obrigatória.
+
 ## 1. Denúncia ("Leite vendeu a companhia de luz por R$ 100 mil")
 Um fato concreto que revolta, e quem paga a conta.
 **Capa com foto (fato) → tabela ou dado (prova) → texto (por que importa) → texto (quem ganha e quem perde) → dado gigante (impacto no bolso) → citação → CTA**

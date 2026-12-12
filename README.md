@@ -7,7 +7,7 @@ Skill **carrossel** para Claude Code: cria carrosséis de Instagram do **Rafazit
 Serve para qualquer tema: economia, política, filosofia, sociologia, problemas da cidade, erros do capitalismo, socialismo, desenvolvimentismo e notícias do dia.
 
 - `carrossel/SKILL.md`: regras fixas, fluxo de trabalho, biblioteca de lâminas e sistema visual.
-- `carrossel/template.html`: biblioteca com 12 tipos de lâmina (capa com foto, capa sem foto, conceito, texto, tabela, dado gigante, lista, comparação, linha do tempo, frase, citação e CTA). O rodapé e a paginação são gerados automaticamente.
+- `carrossel/template.html`: biblioteca com 13 tipos de lâmina (capa com foto, capa sem foto, capa objeto, conceito, texto, tabela, dado gigante, lista, comparação, linha do tempo, frase, citação e CTA). O rodapé e a paginação são gerados automaticamente.
 - `carrossel/references/tipos.md`: 8 tipos de carrossel (denúncia, conceito, lista, mito × fato, linha do tempo, comparação, problema da cidade, resposta rápida), cada um com sua sequência.
 - `carrossel/references/linguagem.md`: guia de voz e glossário popular, do termo técnico para a palavra do dia a dia.
 - `carrossel/references/checklist.md`: checklist para viralizar, compartilhar, converter seguidor, linguagem, rigor e visual.
@@ -24,7 +24,7 @@ ln -s "$PWD/Skill-Carrossel/carrossel" ~/.claude/skills/carrossel
 ## Renderizar
 
 ```bash
-carrossel/scripts/render.sh carrossel/template.html saida 12
+carrossel/scripts/render.sh carrossel/template.html saida 13
 ```
 
 ## Como a skill nasceu

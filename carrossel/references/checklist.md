@@ -2,7 +2,7 @@
 
 ## Viralizar
 - [ ] A capa tem um fato concreto e chocante, entendido sem contexto, em até 15 palavras.
-- [ ] A capa tem o rosto do Rafael (P&B, escurecido) e o texto centralizado.
+- [ ] A capa tem o rosto do Rafael (P&B, escurecido) e o texto centralizado, ou é uma capa objeto que não é normal e pertence ao tema (aí a citação com foto é obrigatória).
 - [ ] A lâmina 2 funciona sozinha e é a mais concreta (tabela/número).
 - [ ] Não há três lâminas densas seguidas; há um dado gigante no meio.
 - [ ] Nenhuma lâmina repete a ideia de outra.
@@ -30,6 +30,8 @@
 - [ ] Se for período eleitoral, nada de pedido explícito de voto.
 
 ## Visual
-- [ ] 1080 × 1440 em todas; Barlow Condensed nos títulos e Barlow no texto.
+- [ ] 1080 × 1350 (4:5) em todas; Barlow Condensed nos títulos e Barlow no texto.
+- [ ] Texto, letreiro e rodapé a 60px ou mais de toda borda; nada encosta em nada.
+- [ ] O objeto recorrente aparece em toda lâmina, no mesmo estilo, e faz algo em cada uma.
 - [ ] Sem chapéu no canto superior esquerdo, sem seta em caixa, sem estouro no rodapé.
 - [ ] PNGs revisados um a um.

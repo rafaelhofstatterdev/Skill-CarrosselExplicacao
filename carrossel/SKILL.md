@@ -1,6 +1,6 @@
 ---
 name: carrossel
-description: Cria, revisa e renderiza carrosséis de Instagram do Rafazitos (@urafazitos) sobre qualquer tema (economia, política, filosofia, sociologia, problemas da cidade, erros do capitalismo, socialismo, desenvolvimentismo, notícias do dia), em formato editorial 3:4 (1080×1440), linguagem popular de trabalhador para trabalhador, dados com fonte, capa que para o scroll e lâminas que funcionam sozinhas no story. Use sempre que pedirem carrossel, post, lâminas, slides para Instagram, análise de carrossel ou adaptação de um tema para a rede do Rafazitos.
+description: Cria, revisa e renderiza carrosséis de Instagram do Rafazitos (@urafazitos) sobre qualquer tema (economia, política, filosofia, sociologia, problemas da cidade, erros do capitalismo, socialismo, desenvolvimentismo, notícias do dia), em formato editorial 4:5 (1080×1350), linguagem popular de trabalhador para trabalhador, dados com fonte, capa que para o scroll e lâminas que funcionam sozinhas no story. Use sempre que pedirem carrossel, post, lâminas, slides para Instagram, análise de carrossel ou adaptação de um tema para a rede do Rafazitos.
 ---
 
 # Carrossel Rafazitos
@@ -8,7 +8,7 @@ description: Cria, revisa e renderiza carrosséis de Instagram do Rafazitos (@ur
 Carrossel assinado por Rafael (@urafazitos), engenheiro civil e militante. A assinatura editorial é **dado, fonte e lado**. Cada peça tem três metas: **viralizar** (alcançar quem não segue), **gerar envio** (DM e story) e **converter seguidor**. No longo prazo, a meta é construir Rafael como autoridade política e intelectual popular.
 
 Arquivos desta skill:
-- `template.html` é a biblioteca de lâminas, com 12 componentes prontos.
+- `template.html` é a biblioteca de lâminas, com 13 componentes prontos.
 - `scripts/render.sh` gera os PNGs.
 - `references/tipos.md` traz as sequências por tipo de carrossel.
 - `references/linguagem.md` é o glossário popular e o guia de voz.
@@ -32,8 +32,11 @@ Arquivos desta skill:
 4. **Uma ideia por lâmina.** Se duas lâminas dizem o mesmo, corta uma. Use quantas lâminas a história pede, em geral de 5 a 9.
 5. **Cada lâmina se sustenta sozinha** no story: título próprio, sem "como vimos".
 6. **Alterne a densidade.** Nunca três lâminas densas seguidas. Intercale com dado gigante, lista, frase ou citação.
-7. **Rafael aparece.** A capa leva a foto em P&B ou a pergunta gigante, e uma lâmina de citação leva a foto colorida. Credencial: "Engenheiro civil · @urafazitos".
+7. **Rafael aparece.** A capa leva a foto em P&B, a pergunta gigante ou o objeto "vaca roxa" (ver item 9), e uma lâmina de citação leva a foto colorida. Com a capa objeto, a citação com foto é obrigatória. Credencial: "Engenheiro civil · @urafazitos".
 8. **Lei eleitoral.** Fora do período de campanha, nada de pedido explícito de voto.
+9. **Capa que para o scroll.** A capa é a miniatura no feed. Além do fato chocante com foto e da pergunta gigante, há a capa **"vaca roxa"** (`.s.capa-objeto`): um objeto que pertence ao tema, mas que não é normal. Pode estar em escala absurda, ser feito do material errado ou ser um objeto da cidade refeito com o tema. Exemplos: um ônibus T.01 feito de notas de dinheiro sob "R$ 6,00"; uma conta de luz do tamanho de um prédio. Ela leva um número ou palavra enorme e uma linha que pergunta ou torce. Um título-cartão simples é falha.
+10. **Um objeto recorrente.** Escolha um objeto do tema e faça-o voltar em toda lâmina, até no CTA. Pode ser o ônibus, a conta de luz, a calçada de losangos (`assets/calcada-losangos.svg`) ou a marmita. Ele age em cada lâmina: carrega o dado, aparece cortado pela borda, muda de estado. É sempre o mesmo desenho, no mesmo estilo, num `<div class="objeto">` com posição e tamanho próprios. Ele não é enfeite: se não diz nada na lâmina, sai dela.
+11. **Margem segura e nada sobreposto.** Texto, letreiro e rodapé ficam a pelo menos 60px de toda borda, porque o Instagram corta e cobre os cantos. Só imagem pode sangrar para fora da borda, de propósito. Nenhum texto encosta em outro texto, numa imagem, no objeto ou no letreiro.
 
 ## 2. Fluxo
 
@@ -49,7 +52,7 @@ Arquivos desta skill:
    
    O script do template gera sozinho o id, o letreiro, a paginação, o @ e o "ARRASTE →".
 6. **Renderizar:** `scripts/render.sh carrosseis/<tema>/carrossel.html carrosseis/<tema>/png <n>`.
-7. **Revisar cada PNG** com Read: texto sobreposto, estouro no rodapé, foto cortando o título, linha órfã. Ajuste tamanho e `top` do `.corpo` e renderize de novo.
+7. **Revisar cada PNG** com Read: texto sobreposto, estouro no rodapé, foto cortando o título, linha órfã, texto a menos de 60px da borda, objeto recorrente presente e no mesmo estilo. Ajuste tamanho e `top` do `.corpo` e renderize de novo.
 8. **Escrever a legenda** em `legenda.md`:
    - uma primeira linha que recompense quem já leu;
    - contexto e nuance, além da teoria;
@@ -65,6 +68,8 @@ Arquivos desta skill:
 |---|---|---|
 | Capa com foto | `.s.capa` | Fato chocante ou consequência; foto P&B escurecida, texto centralizado |
 | Capa sem foto | `.s.capa-tipo` | Pergunta ou conceito ("O que é socialismo?") |
+| Capa objeto | `.s.capa-objeto` `.ilus` | "Vaca roxa": objeto do tema fora do normal, número ou palavra enorme e uma linha de gancho |
+| Objeto recorrente | `.objeto` | O mesmo objeto em toda lâmina, num `div` com posição e tamanho próprios |
 | Conceito | `.verbete` `.classe` `.def` | Definição popular de um termo |
 | Texto | `.tit` + `p` | Explicação: conclusão no título e 2–3 parágrafos curtos |
 | Tabela | `.linha-t` | Até 5 itens com valor (vendas, preços, lucros) |
@@ -89,7 +94,7 @@ Se o texto estourar, encurte o texto antes de diminuir a fonte.
 
 ## 4. Sistema visual (não mudar)
 
-- **Formato:** 1080 × 1440 (3:4) em todas as lâminas.
+- **Formato:** 1080 × 1350 (4:5) em todas as lâminas, como no `DESIGN.md` do Rafazitos no MemoriaIA (`carrossel: 1080x1350`). Vale desde 2026-12-12; antes era 3:4 (1080 × 1440).
 - **Cores:**
 
   | Cor | Hex | Uso |

@@ -22,7 +22,7 @@
   --info:"Barlow Condensed","Arial Narrow",sans-serif;--texto:"Barlow",system-ui,sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#111;font-family:var(--texto)}
-.s{width:1080px;height:1440px;position:relative;overflow:hidden;background:var(--carvao);color:var(--gelo);display:none}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--carvao);color:var(--gelo);display:none}
 .s.on{display:block}
 body.todas .s{display:block;margin-bottom:40px}
 
@@ -49,6 +49,20 @@ p strong{font-weight:700;color:var(--gelo)}
 /* ---------- CAPA SEM FOTO (pergunta/palavra gigante) ---------- */
 .capa-tipo .manchete{position:absolute;left:80px;right:80px;top:50%;transform:translateY(-50%);text-align:center;font:900 150px/.9 var(--info);text-transform:uppercase}
 .capa-tipo .manchete span{display:block;color:var(--ocre)}
+
+/* ---------- CAPA OBJETO ("vaca roxa": objeto do tema em escala absurda ou material errado) ---------- */
+.capa-objeto .topo{position:absolute;left:80px;right:80px;top:180px;text-align:center}
+.capa-objeto .manchete{font:900 120px/.92 var(--info);text-transform:uppercase}
+.capa-objeto .manchete span{display:block;color:var(--ocre)}
+.capa-objeto .gancho{font:600 42px/1.25 var(--texto);color:var(--suave);margin:26px 0 0}
+.capa-objeto .ilus{position:absolute;left:60px;right:60px;top:600px;bottom:150px}
+.capa-objeto .ilus>*{width:100%;height:100%;object-fit:contain;display:block}
+
+/* ---------- OBJETO RECORRENTE (o mesmo objeto volta em toda lâmina) ----------
+   Sempre num <div class="objeto"> com top/left/width/height próprios; o SVG ou a imagem dentro a 100%.
+   Nunca por cima de texto, do letreiro ou do rodapé. */
+.objeto{position:absolute;z-index:1}
+.objeto>*{width:100%;height:100%;object-fit:contain;display:block}
 
 /* ---------- CONCEITO (verbete) ---------- */
 .verbete{font:900 150px/.9 var(--info);text-transform:uppercase;color:var(--ocre)}
@@ -100,7 +114,7 @@ p strong{font-weight:700;color:var(--gelo)}
 .frase em{font-style:normal;color:var(--granito)}
 
 /* ---------- CITAÇÃO (foto colorida) ---------- */
-.citacao .foto{position:absolute;inset:0 0 560px 0;background:rgb(225,149,2) url(assets/retrato-rafael-ocre.webp) center 25%/cover}
+.citacao .foto{position:absolute;inset:0 0 520px 0;background:rgb(225,149,2) url(assets/retrato-rafael-ocre.webp) center 25%/cover}
 .citacao .foto:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,var(--carvao))}
 .citacao .q{position:absolute;left:96px;right:96px;bottom:170px}
 .citacao .nome{font:800 40px/1 var(--info);letter-spacing:.06em;text-transform:uppercase}
@@ -121,6 +135,16 @@ p strong{font-weight:700;color:var(--gelo)}
 <!-- CAPA SEM FOTO — para conceito ("O que é socialismo?") -->
 <section class="s capa-tipo">
   <div class="manchete">[O que é]<span>[socialismo?]</span></div>
+</section>
+
+<!-- CAPA OBJETO — a "vaca roxa": um objeto do tema que não é normal (escala absurda, material errado,
+     objeto da cidade refeito com o tema). Título-cartão simples aqui é falha. -->
+<section class="s capa-objeto">
+  <div class="topo">
+    <div class="manchete">[Número ou palavra enorme]<span>[virada curta.]</span></div>
+    <p class="gancho">[Uma linha que pergunta ou torce. ≤ 10 palavras.]</p>
+  </div>
+  <div class="ilus"><!-- <svg viewBox="…">…</svg> ou <img src="…"> --></div>
 </section>
 
 <!-- CONCEITO — definição em uma frase popular -->
