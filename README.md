@@ -1,30 +1,34 @@
-# Skill-Carrossel
+# Skill-CarrosselExplicacao
 
-Skill **carrossel** para Claude Code: cria carrosséis de Instagram do **Rafazitos (@urafazitos)**, que são política do RS com **dado, fonte e lado**, em linguagem que qualquer trabalhador entende.
+Skill **carrossel-explicacao** para Claude Code (até 2026-12-12 se chamava `carrossel`, no repositório Skill-Carrossel): cria carrosséis de Instagram do **Rafazitos (@urafazitos)**, que são política do RS com **dado, fonte e lado**, em linguagem que qualquer trabalhador entende.
+
+## Dois formatos
+
+Este repositório é o carrossel **longo de explicação e opinião**: texto, dado e fonte, lâminas internas em carvão. O carrossel **curto e ilustrado** (poucas palavras, cena em vez de parágrafo, para explicação rápida, humor e serviço útil) está em [Skill-CarrosselCurto](https://github.com/rafaelhofstatterdev/Skill-CarrosselCurto).
 
 ## Conteúdo
 
 Serve para qualquer tema: economia, política, filosofia, sociologia, problemas da cidade, erros do capitalismo, socialismo, desenvolvimentismo e notícias do dia.
 
-- `carrossel/SKILL.md`: regras fixas, fluxo de trabalho, biblioteca de lâminas e sistema visual.
-- `carrossel/template.html`: biblioteca com 13 tipos de lâmina (capa com foto, capa sem foto, capa objeto, conceito, texto, tabela, dado gigante, lista, comparação, linha do tempo, frase, citação e CTA). O rodapé e a paginação são gerados automaticamente.
-- `carrossel/references/tipos.md`: 8 tipos de carrossel (denúncia, conceito, lista, mito × fato, linha do tempo, comparação, problema da cidade, resposta rápida), cada um com sua sequência.
-- `carrossel/references/linguagem.md`: guia de voz e glossário popular, do termo técnico para a palavra do dia a dia.
-- `carrossel/references/checklist.md`: checklist para viralizar, compartilhar, converter seguidor, linguagem, rigor e visual.
-- `carrossel/scripts/render.sh`: renderiza as lâminas em PNG com Chrome headless.
+- `carrossel-explicacao/SKILL.md`: regras fixas, fluxo de trabalho, biblioteca de lâminas e sistema visual.
+- `carrossel-explicacao/template.html`: biblioteca com 13 tipos de lâmina (capa com foto, capa sem foto, capa objeto, conceito, texto, tabela, dado gigante, lista, comparação, linha do tempo, frase, citação e CTA). O rodapé e a paginação são gerados automaticamente.
+- `carrossel-explicacao/references/tipos.md`: 8 tipos de carrossel (denúncia, conceito, lista, mito × fato, linha do tempo, comparação, problema da cidade, resposta rápida), cada um com sua sequência.
+- `carrossel-explicacao/references/linguagem.md`: guia de voz e glossário popular, do termo técnico para a palavra do dia a dia.
+- `carrossel-explicacao/references/checklist.md`: checklist para viralizar, compartilhar, converter seguidor, linguagem, rigor e visual.
+- `carrossel-explicacao/scripts/render.sh`: renderiza as lâminas em PNG com Chrome headless.
 - `exemplos/leite-zucco/`: exemplo completo do tipo denúncia.
 
 ## Instalar
 
 ```bash
-git clone https://github.com/rafaelhofstatterdev/Skill-Carrossel.git
-ln -s "$PWD/Skill-Carrossel/carrossel" ~/.claude/skills/carrossel
+git clone https://github.com/rafaelhofstatterdev/Skill-CarrosselExplicacao.git
+ln -s "$PWD/Skill-CarrosselExplicacao/carrossel-explicacao" ~/.claude/skills/carrossel-explicacao
 ```
 
 ## Renderizar
 
 ```bash
-carrossel/scripts/render.sh carrossel/template.html saida 13
+carrossel-explicacao/scripts/render.sh carrossel-explicacao/template.html saida 13
 ```
 
 ## Como a skill nasceu

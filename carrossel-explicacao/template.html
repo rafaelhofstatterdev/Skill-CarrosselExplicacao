@@ -43,16 +43,16 @@ p strong{font-weight:700;color:var(--gelo)}
 /* ---------- CAPA (foto P&B escurecida, texto centralizado) ---------- */
 .capa .foto{position:absolute;inset:0;background:url(assets/retrato-rafael-ocre.webp) center 20%/cover;filter:grayscale(1) contrast(1.1)}
 .capa .foto:after{content:"";position:absolute;inset:0;background:rgba(37,40,42,.7)}
-.capa .manchete{position:absolute;left:80px;right:80px;top:50%;transform:translateY(-50%);text-align:center;font:900 118px/.92 var(--info);text-transform:uppercase}
+.capa .manchete{position:absolute;left:80px;right:80px;top:50%;transform:translateY(-50%);text-align:center;font:900 118px/.98 var(--info);letter-spacing:.04em;text-transform:uppercase}
 .capa .manchete span{display:block;color:var(--ocre)}
 
 /* ---------- CAPA SEM FOTO (pergunta/palavra gigante) ---------- */
-.capa-tipo .manchete{position:absolute;left:80px;right:80px;top:50%;transform:translateY(-50%);text-align:center;font:900 150px/.9 var(--info);text-transform:uppercase}
+.capa-tipo .manchete{position:absolute;left:80px;right:80px;top:50%;transform:translateY(-50%);text-align:center;font:900 140px/.98 var(--info);letter-spacing:.04em;text-transform:uppercase}
 .capa-tipo .manchete span{display:block;color:var(--ocre)}
 
 /* ---------- CAPA OBJETO ("vaca roxa": objeto do tema em escala absurda ou material errado) ---------- */
 .capa-objeto .topo{position:absolute;left:80px;right:80px;top:180px;text-align:center}
-.capa-objeto .manchete{font:900 120px/.92 var(--info);text-transform:uppercase}
+.capa-objeto .manchete{font:900 120px/.98 var(--info);letter-spacing:.04em;text-transform:uppercase}
 .capa-objeto .manchete span{display:block;color:var(--ocre)}
 .capa-objeto .gancho{font:600 42px/1.25 var(--texto);color:var(--suave);margin:26px 0 0}
 .capa-objeto .ilus{position:absolute;left:60px;right:60px;top:600px;bottom:150px}
@@ -66,7 +66,7 @@ p strong{font-weight:700;color:var(--gelo)}
 
 /* ---------- CONCEITO (verbete) ---------- */
 .verbete{font:900 150px/.9 var(--info);text-transform:uppercase;color:var(--ocre)}
-.classe{font:italic 600 36px/1.3 var(--texto);color:var(--suave);margin:18px 0 44px}
+.classe{font:600 36px/1.3 var(--texto);color:var(--suave);margin:18px 0 44px}
 .def{font:600 50px/1.3 var(--texto);border-left:8px solid var(--ocre);padding-left:34px;margin-bottom:44px}
 
 /* ---------- TABELA ---------- */
@@ -119,7 +119,7 @@ p strong{font-weight:700;color:var(--gelo)}
 .citacao .q{position:absolute;left:96px;right:96px;bottom:170px}
 .citacao .nome{font:800 40px/1 var(--info);letter-spacing:.06em;text-transform:uppercase}
 .citacao .cargo{font:500 30px/1.3 var(--texto);color:var(--suave);margin:8px 0 36px}
-.citacao blockquote{font:italic 700 78px/1.15 var(--texto);border-left:8px solid var(--ocre);padding-left:34px}
+.citacao blockquote{font:700 78px/1.15 var(--texto);border-left:8px solid var(--ocre);padding-left:34px}
 
 /* ---------- CTA ---------- */
 .btn{display:inline-block;margin-top:24px;border:4px solid var(--ocre);color:var(--ocre);font:800 46px/1 var(--info);letter-spacing:.06em;padding:24px 44px;border-radius:3px}
@@ -238,7 +238,7 @@ p strong{font-weight:700;color:var(--gelo)}
 
 <!-- CITAÇÃO — Rafael, frase ≤ 12 palavras -->
 <section class="s citacao"><div class="foto"></div>
-  <div class="q"><div class="nome">Rafael</div><div class="cargo">Engenheiro civil · @urafazitos</div>
+  <div class="q"><div class="nome">Rafael</div><div class="cargo">@urafazitos</div>
   <blockquote>“[Frase curta e citável.]”</blockquote></div>
 </section>
 

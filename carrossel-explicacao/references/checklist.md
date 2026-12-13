@@ -13,7 +13,7 @@
 - [ ] A legenda pede envio para alguém específico.
 
 ## Converter seguidor
-- [ ] Rafael aparece como autor (foto, nome, "engenheiro civil").
+- [ ] Rafael aparece como autor (foto, "RAFAEL · @urafazitos", sem credencial).
 - [ ] O CTA é curto: pergunta para comentar + "SIGA @URAFAZITOS".
 - [ ] A promessa do perfil fica clara ("dado, fonte e lado").
 

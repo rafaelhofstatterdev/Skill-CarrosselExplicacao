@@ -1,9 +1,9 @@
 ---
-name: carrossel
-description: Cria, revisa e renderiza carrosséis de Instagram do Rafazitos (@urafazitos) sobre qualquer tema (economia, política, filosofia, sociologia, problemas da cidade, erros do capitalismo, socialismo, desenvolvimentismo, notícias do dia), em formato editorial 4:5 (1080×1350), linguagem popular de trabalhador para trabalhador, dados com fonte, capa que para o scroll e lâminas que funcionam sozinhas no story. Use sempre que pedirem carrossel, post, lâminas, slides para Instagram, análise de carrossel ou adaptação de um tema para a rede do Rafazitos.
+name: carrossel-explicacao
+description: Cria, revisa e renderiza carrosséis de Instagram do Rafazitos (@urafazitos) sobre qualquer tema (economia, política, filosofia, sociologia, problemas da cidade, erros do capitalismo, socialismo, desenvolvimentismo, notícias do dia), em formato editorial 4:5 (1080×1350), linguagem popular de trabalhador para trabalhador, dados com fonte, capa que para o scroll e lâminas que funcionam sozinhas no story. Use sempre que pedirem carrossel, post, lâminas, slides para Instagram, análise de carrossel ou adaptação de um tema para a rede do Rafazitos. Este é o formato LONGO de explicação e opinião, com texto, dado e fonte; para carrossel curto e ilustrado (explicação rápida em cena, humor e meme, serviço útil, poucas palavras por lâmina), use a skill `carrossel-curto`.
 ---
 
-# Carrossel Rafazitos
+# Carrossel de explicação — Rafazitos
 
 Carrossel assinado por Rafael (@urafazitos), engenheiro civil e militante. A assinatura editorial é **dado, fonte e lado**. Cada peça tem três metas: **viralizar** (alcançar quem não segue), **gerar envio** (DM e story) e **converter seguidor**. No longo prazo, a meta é construir Rafael como autoridade política e intelectual popular.
 
@@ -32,10 +32,10 @@ Arquivos desta skill:
 4. **Uma ideia por lâmina.** Se duas lâminas dizem o mesmo, corta uma. Use quantas lâminas a história pede, em geral de 5 a 9.
 5. **Cada lâmina se sustenta sozinha** no story: título próprio, sem "como vimos".
 6. **Alterne a densidade.** Nunca três lâminas densas seguidas. Intercale com dado gigante, lista, frase ou citação.
-7. **Rafael aparece.** A capa leva a foto em P&B, a pergunta gigante ou o objeto "vaca roxa" (ver item 9), e uma lâmina de citação leva a foto colorida. Com a capa objeto, a citação com foto é obrigatória. Credencial: "Engenheiro civil · @urafazitos".
+7. **Rafael aparece.** A capa leva a foto em P&B, a pergunta gigante ou o objeto "vaca roxa" (ver item 9), e uma lâmina de citação leva a foto colorida sobre ocre (a única foto colorida do sistema). Com a capa objeto, a citação com foto é obrigatória. Assinatura: "RAFAEL · @urafazitos", sem credencial. A citação nunca vai em itálico: aspas e fio ocre já marcam a fala.
 8. **Lei eleitoral.** Fora do período de campanha, nada de pedido explícito de voto.
-9. **Capa que para o scroll.** A capa é a miniatura no feed. Além do fato chocante com foto e da pergunta gigante, há a capa **"vaca roxa"** (`.s.capa-objeto`): um objeto que pertence ao tema, mas que não é normal. Pode estar em escala absurda, ser feito do material errado ou ser um objeto da cidade refeito com o tema. Exemplos: um ônibus T.01 feito de notas de dinheiro sob "R$ 6,00"; uma conta de luz do tamanho de um prédio. Ela leva um número ou palavra enorme e uma linha que pergunta ou torce. Um título-cartão simples é falha.
-10. **Um objeto recorrente.** Escolha um objeto do tema e faça-o voltar em toda lâmina, até no CTA. Pode ser o ônibus, a conta de luz, a calçada de losangos (`assets/calcada-losangos.svg`) ou a marmita. Ele age em cada lâmina: carrega o dado, aparece cortado pela borda, muda de estado. É sempre o mesmo desenho, no mesmo estilo, num `<div class="objeto">` com posição e tamanho próprios. Ele não é enfeite: se não diz nada na lâmina, sai dela.
+9. **Capa que para o scroll.** A capa é a miniatura no feed. Além do fato chocante com foto e da pergunta gigante, há a capa **"vaca roxa"** (`.s.capa-objeto`): um objeto que pertence ao tema, mas que não é normal. Pode estar em escala absurda, ser feito do material errado ou ser um objeto da cidade refeito com o tema. Exemplos: um ônibus feito de notas de dinheiro sob "R$ 6,00"; uma conta de luz do tamanho de um prédio. Ela leva um número ou palavra enorme e uma linha que pergunta ou torce. Um título-cartão simples é falha.
+10. **Um objeto recorrente.** Escolha um objeto do tema e faça-o voltar em toda lâmina, até no CTA. Pode ser o ônibus, a conta de luz, a calçada de losangos (`assets/calcada-losangos.svg`) ou a marmita. Ele age em cada lâmina: carrega o dado, aparece cortado pela borda, muda de estado. É sempre o mesmo desenho, no estilo do sistema: **colagem de foto real em P&B com retícula sobre bloco chapado** (ocre, granito ou gelo), papel rasgado na borda, sem degradê, brilho ou 3D (o mesmo vale para a capa "vaca roxa"). Fica num `<div class="objeto">` com posição e tamanho próprios. Ele não é enfeite: se não diz nada na lâmina, sai dela.
 11. **Margem segura e nada sobreposto.** Texto, letreiro e rodapé ficam a pelo menos 60px de toda borda, porque o Instagram corta e cobre os cantos. Só imagem pode sangrar para fora da borda, de propósito. Nenhum texto encosta em outro texto, numa imagem, no objeto ou no letreiro.
 
 ## 2. Fluxo
@@ -85,7 +85,7 @@ Arquivos desta skill:
 
 | Elemento | Tamanho |
 |---|---|
-| Manchete da capa | 104–150px, caixa alta |
+| Manchete da capa | 104–150px (padrão 140), caixa alta, entrelinha 0,98, espaçamento +4% |
 | Título interno | 76px |
 | Texto corrido | 42px (36px se apertar) |
 | Fonte do rodapé | 27px |
